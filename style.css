@@ -1,0 +1,108 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f5fff5;
+}
+
+header {
+    background: #2e7d32;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #1b5e20;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    background: #2e7d32;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    font-size: 16px;
+}
+
+.contact-buttons a {
+    display: inline-block;
+    margin: 10px;
+    text-decoration: none;
+    background: #388e3c;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+#gallery {
+    padding: 20px;
+    text-align: center;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.video {
+    margin-top: 20px;
+}
+
+
+#details {
+    padding: 20px;
+    background: #f5fff5;
+}
+
+.details-box {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.details-box h3 {
+    color: green;
+}
